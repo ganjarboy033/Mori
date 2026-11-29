@@ -69,9 +69,9 @@ input[type="text"]:focus {
 
 #downloadBtn {
   padding: 16px;
-  background-color: var(--primary);
-  color: var(--on-primary);
-  border: 1px solid var(--primary);
+  background-color: var(--accent);
+  color: #172b25;
+  border: 1px solid var(--accent);
   border-radius: var(--radius-xl);
   font-size: 0.9rem;
   font-weight: 600;
@@ -82,7 +82,8 @@ input[type="text"]:focus {
 }
 
 #downloadBtn:hover {
-  background-color: #333;
+  background-color: var(--accent-strong);
+  border-color: var(--accent-strong);
 }
 
 #loader {
@@ -239,7 +240,7 @@ input[type="text"]:focus {
 }
 
 .thumbnail-wrapper::before {
-  content: "MORI";
+  content: "MORIDROP";
   position: absolute;
   font-weight: 800;
   letter-spacing: 10px;
@@ -671,7 +672,7 @@ input[type="text"]:focus {
 }
 
 .mori-player-container.is-audio::before {
-  content: "MORI";
+  content: "MORIDROP";
   position: absolute;
   font-weight: 800;
   letter-spacing: 12px;

@@ -6,12 +6,12 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
     />
-    <title>Mori</title>
+    <title>MoriDrop</title>
     <meta
       name="description"
       content="Save and download videos, photos, and music from 16 platforms. No watermarks. No accounts. No tracking. Everything stays on your device."
     />
-    <meta property="og:title" content="Mori" />
+    <meta property="og:title" content="MoriDrop" />
     <meta
       property="og:description"
       content="Save and download videos, photos, and music from 16 platforms. No watermarks. No accounts. No tracking. Everything stays on your device."
@@ -28,8 +28,15 @@
   <body>
     <canvas id="bgAnimationCanvas" class="bg-animation-canvas"></canvas>
     <div class="app-container">
-      <header>
-        <h1>Mori</h1>
+      <header class="app-brand">
+        <h1 aria-label="MoriDrop">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 16.5v2A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-word">Mori<span class="brand-drop">Drop</span></span>
+        </h1>
       </header>
 
       <main>
